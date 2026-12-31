@@ -1,0 +1,35 @@
+# Delphi UI panel — INIT-HF-001 round 2
+
+The panel ran in two rounds. Experts were simulated roles, not named people.
+
+| Expert | Focus |
+|---|---|
+| Food-delivery consumer UX | Subscriber journeys, meal cards, status |
+| Visual and brand | Type, colour, imagery placeholders |
+| Mobile-first interaction | Thumb reach, spacing, tap targets |
+| Accessibility | WCAG AA contrast, labels, focus |
+| Ops-tool UX | Kitchen, delivery, and admin density |
+
+## Round 1
+
+Each expert scored the live screens. Shared findings: the grey shell reads as an internal tool, status is a bare word, empty and error text is easy to miss, and kitchen and delivery lose the meal after the mark.
+
+## Round 2
+
+The panel converged on one brief:
+
+- Brand green `#0f7a4a` on white, warm accent `#e85d04`, page background `#f6f3ee`.
+- Type: page title, card body, muted labels.
+- Cards with a light border and shadow. Status stays visible as text on the meal row.
+- Shared header with Plan, Meals, Pay, and Admin.
+- Sign-in and sign-up stay centred cards.
+- Empty, loading, and error sentences already required by the PRD stay on the screen.
+- Contrast of brand green on white meets WCAG AA for large text and buttons.
+- Photos are not in this round. Meal names stay the imagery stand-in.
+- Kitchen keeps a ready meal on the list. Delivery keeps a delivered meal on the list.
+- Plan screen offers Resume after Pause.
+- Admin screen offers a form to add a kitchen or delivery account.
+
+## Converged brief location
+
+This file, and the hi-fi direction section added to `docs/ux/INIT-HF-001/ux-brief.md`.
