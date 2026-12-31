@@ -62,3 +62,26 @@ on-behalf-of: Cursor Agent
 - round: 1
 - applies-to: 1
 - targets: D7
+
+## Q3 — Which solution candidate to promote · round 2, 1 of 1
+
+- question: Which solution candidate for INIT-HF-001 goes on as the promoted solution?
+- scenario: Candidate 1 passed its review. Candidate 2 is the red team's no-rival record, so there is one candidate to promote. The owner chooses whether candidate 1 becomes the promoted solution.
+- example: Promote candidate 1. healthy-foods-api owns payment acceptance and the meal booking record; healthy-foods shows the screens.
+- recommendation: A — Candidate 1 is the only candidate, and its review passed. Candidate 2 found no stronger shape. Sending it back would delay contract CTR-01 and contract CTR-02 with no stronger design.
+- rests-on: candidate 1 review passed [observed: docs/solution/INIT-HF-001-review.md]; candidate 2 is a no-rival record [observed: docs/solution/INIT-HF-001/2.md]; the signed PRD names contract CTR-01 and contract CTR-02 [observed: docs/prd/INIT-HF-001.md]
+- options:
+
+| option | text | pros | cons |
+|---|---|---|---|
+| **A** | Promote candidate 1: healthy-foods-api owns payment acceptance and the meal booking record; healthy-foods shows the screens | requirement REQ-06, requirement REQ-07, and requirement REQ-12 stay on one record owner | the screens wait until the API operations exist |
+| **B** | Do not promote candidate 1; send the solution back for another candidate | a later design could move a record | candidate 2 found no stronger shape, and a return delays the contract lane |
+
+- raiser: tech-lead
+- blocks: true
+- kind: solution-choice
+- answer: Promote candidate 1. healthy-foods-api owns payment acceptance and the meal booking record; healthy-foods shows the screens.
+- answered-by: owner
+- round: 2
+- applies-to: 1
+- targets: SLD-01
