@@ -20,10 +20,14 @@ model: grok-4.7
 
 healthy-foods-api wave 1 and healthy-foods wave 1 both start against the signed contracts. The screens switch on for users only after the API wave is live. The critical path is the API wave, then the web wave switch-on. No repo is waiting.
 
+Round 2 adds wave 2. The API wave lands resume, signup role, session email, and meal status lists. The web wave lands the visual system, Resume, and the admin account form. The web wave waits for the API wave.
+
 ## order
 
 1. healthy-foods-api wave 1 builds the pay and meal routes and provides contract CTR-01 and contract CTR-02.
 2. healthy-foods wave 1 builds the screens against those signed contracts. It switches the screens on for users after the API wave is live.
+3. healthy-foods-api wave 2 adds resume, keeps the requested signup role, puts email on the session token, and keeps ready and delivered meals on the kitchen and delivery lists.
+4. healthy-foods wave 2 restyles the screens and adds Resume and the admin account form after the API wave 2 routes exist.
 
 ## waits
 
