@@ -22,12 +22,16 @@ healthy-foods-api wave 1 and healthy-foods wave 1 both start against the signed 
 
 Round 2 adds wave 2. The API wave lands resume, signup role, session email, and meal status lists. The web wave lands the visual system, Resume, and the admin account form. The web wave waits for the API wave.
 
+Round 3 adds wave 3. The API wave lists the catalog, stores meal photo, kcal, price, and diet tag, and keeps empty-state text off a non-empty kitchen or delivery list. The web wave finishes the food-app screens, routes each role after sign-in, and refuses admin to a subscriber. The web wave waits for the API wave.
+
 ## order
 
 1. healthy-foods-api wave 1 builds the pay and meal routes and provides contract CTR-01 and contract CTR-02.
 2. healthy-foods wave 1 builds the screens against those signed contracts. It switches the screens on for users after the API wave is live.
 3. healthy-foods-api wave 2 adds resume, keeps the requested signup role, puts email on the session token, and keeps ready and delivered meals on the kitchen and delivery lists.
 4. healthy-foods wave 2 restyles the screens and adds Resume and the admin account form after the API wave 2 routes exist.
+5. healthy-foods-api wave 3 lists the catalog, stores meal photo, kcal, price, and diet tag, and returns kitchen and delivery lists without an empty-state sentence when a meal is present.
+6. healthy-foods wave 3 finishes every screen, routes by role after sign-in, and refuses admin to a subscriber after the API wave 3 routes exist.
 
 ## waits
 

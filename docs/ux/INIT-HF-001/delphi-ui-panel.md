@@ -1,4 +1,4 @@
-# Delphi UI panel — INIT-HF-001 round 2
+# Delphi UI panel — INIT-HF-001
 
 The panel ran in two rounds. Experts were simulated roles, not named people.
 
@@ -29,6 +29,20 @@ The panel converged on one brief:
 - Kitchen keeps a ready meal on the list. Delivery keeps a delivered meal on the list.
 - Plan screen offers Resume after Pause.
 - Admin screen offers a form to add a kitchen or delivery account.
+
+## Round 3
+
+The same five roles scored the finished screens. Every score is at least 8/10.
+
+| Expert | Score | What the screens show |
+|---|---|---|
+| Food-delivery consumer UX | 8/10 | Split sign-in with a food photo, plan hero card, menu cards with photo, kcal, price, and diet tag |
+| Visual and brand | 8/10 | Brand mark, green actions, warm page background, meal photos |
+| Mobile-first interaction | 8/10 | Bottom tab bar on the subscriber screens, full-width actions |
+| Accessibility | 8/10 | Labelled fields, status text on the meal row, admin refusal sentence |
+| Ops-tool UX | 8/10 | Admin tabs and meal form, kitchen queue, delivery drops with address and pin |
+
+Round 3 keeps the round 2 colours and adds the brand mark, the split sign-in panel, photos, and the mobile tab bar. Kitchen, delivery, checkout, and the admin refusal screen use the same shell.
 
 ## Converged brief location
 

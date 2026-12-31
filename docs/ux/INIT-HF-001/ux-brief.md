@@ -206,6 +206,14 @@ Round 2 visual system, from the Delphi panel in `docs/ux/INIT-HF-001/delphi-ui-p
 - Kitchen and delivery keep the meal status on the list after the mark.
 - WCAG AA contrast on the green buttons. Meal names stand in for photos.
 
+Round 3, scored on the finished screens:
+
+- Brand mark in the header. Sign-in and sign-up use a split food panel.
+- Menu, kitchen, and admin meal cards show a photo, kcal, price, and diet tag.
+- Subscriber screens use a mobile bottom tab bar.
+- Kitchen and delivery land on their own screens after sign-in.
+- A subscriber opening admin sees “Admin is only for admin accounts.”
+
 ## manifest
 
 ```json
