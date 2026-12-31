@@ -81,6 +81,16 @@ None.
   "spikes": [],
   "promote": {"q": "Q3", "chosen_n": 1, "why": "Promote candidate 1. healthy-foods-api owns payment acceptance and the meal booking record; healthy-foods shows the screens."},
   "review": {"cycle": 1, "status": "resolved", "entries": [{"q": "Q1", "from": "review solution-gaps confirm", "answer": "Confirm the promoted solution with no change."}], "comments": ["The gap sweep found nothing. The owner confirms the review."]},
-  "handoff": {"stage": "write-solution", "outcome": "promoted"}
+  "folded": ["Q1"],
+  "handoff": {
+    "stage": "write-solution",
+    "outcome": "folded",
+    "forge": {
+      "title": "solution: INIT-HF-001",
+      "body-from": "docs/solution/INIT-HF-001.md",
+      "comment-from": "docs/solution/INIT-HF-001-review.md",
+      "includable": ["docs/impact/", "docs/solution/"]
+    }
+  }
 }
 ```
