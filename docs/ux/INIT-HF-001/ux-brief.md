@@ -194,6 +194,17 @@ Information architecture: Sign-in leads to the role home. Subscriber: plan, diet
 | Source | What | Effect |
 |---|---|---|
 | Figma | Figma is not connected on this run | Journey flows are Mermaid here; Figma pages are added before hi-fi |
+| Round 2 UI | The Delphi panel converged a visual system | See hi-fi direction below and `docs/ux/INIT-HF-001/delphi-ui-panel.md` |
+
+## hi-fi-direction
+
+Round 2 visual system, from the Delphi panel in `docs/ux/INIT-HF-001/delphi-ui-panel.md`:
+
+- Brand green `#0f7a4a`, warm accent `#e85d04`, page `#f6f3ee`, white cards.
+- Shared header. Plan, meals, pay, admin, sign-in, and sign-up use the same card and button style.
+- Resume sits beside Pause. Admin can add a kitchen or delivery account.
+- Kitchen and delivery keep the meal status on the list after the mark.
+- WCAG AA contrast on the green buttons. Meal names stand in for photos.
 
 ## manifest
 

@@ -25,3 +25,5 @@ Current stage: review-ux
 | test-plan | docs/ux/INIT-HF-001/test-plan.md | 1 | draft |
 | validation-report | docs/ux/INIT-HF-001/validation-report.md | 1 | proceed |
 | review | docs/ux/INIT-HF-001/review.md | 1 | pass |
+| delphi-ui-panel | docs/ux/INIT-HF-001/delphi-ui-panel.md | 2 | converged |
+| ux-brief hi-fi | docs/ux/INIT-HF-001/ux-brief.md | 2 | hi-fi direction recorded |
