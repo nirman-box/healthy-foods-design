@@ -20,19 +20,19 @@ model: grok-4.7
 
 D1 PASS. Requirement REQ-01 through requirement REQ-58 land in the two impacted repos.
 
-D2 PASS. Contract CTR-01 and contract CTR-02 each have provider healthy-foods-api, which the impact map has in.
+D2 PASS. Contract CTR-01 and contract CTR-02 each have provider healthy-foods-api.
 
 D3 PASS. The order is healthy-foods-api first, then healthy-foods.
 
-D4 PASS. The impact map cites the API router mount and the web BFF route.
+D4 PASS. The impact map cites the API router mount.
 
 D5 PASS. The impact map has no out repo.
 
-D6 PASS. The signed PRD defines contract CTR-01 and contract CTR-02, and candidate 1 adopts both ids.
+D6 PASS. The signed PRD defines contract CTR-01 and contract CTR-02.
 
-D7 PASS. Both contracts are extensions, and each rollout publishes the API operations before the screens.
+D7 PASS. Both contracts are extensions, and the API operations publish first.
 
-D8 PASS. Payment acceptance and the meal booking record each have a mitigation in decision SLD-01 and decision SLD-02.
+D8 PASS. Decision SLD-01 records payment acceptance on the API.
 
 ## outs
 
@@ -46,34 +46,31 @@ Contract CTR-02 threatens requirement REQ-12 if the screens keep a second bookin
 
 ## callouts
 
-The sub-agent runtime could not start a separate judge, so this review ran from the files in this session.
+The owner confirmed the promoted solution review with no change.
 
 ## recommendation
 
-Pass. D1 through D8 pass, and there is no out repo to challenge.
+Pass. D1 through D8 pass on the promoted solution.
 
 ## manifest
 
 ```json
 {
   "item": "INIT-HF-001",
-  "stage": "candidate-1",
+  "stage": "promoted",
   "round": 1,
   "history": [],
   "sources": [
     {"artifact": "prd", "repo": "nirman-box/healthy-foods-meta", "path": "docs/prd/INIT-HF-001.md", "commit": "654e750b4f647ac1db49db26d15a1378a28f16ec", "status": "signed"},
     {"artifact": "impact", "repo": "nirman-box/healthy-foods-design", "path": "docs/impact/INIT-HF-001.md", "commit": "3d60322a4122c182a6d53a06c599f0e701b80d0c", "status": "unsigned"},
-    {"artifact": "solution-candidate", "repo": "nirman-box/healthy-foods-design", "path": "docs/solution/INIT-HF-001/1.md", "commit": "7e9397d217807db6023dfd0aac281ff5180a4241", "status": "unsigned"}
+    {"artifact": "solution", "repo": "nirman-box/healthy-foods-design", "path": "docs/solution/INIT-HF-001.md", "commit": "2b371712ade06b147825fdf268ac4f801ac869f3", "status": "unsigned"}
   ],
-  "callouts": [
-    {"source": "judge", "what": "the sub-agent runtime could not start a separate judge", "effect": "this review ran from the files in this session"}
-  ],
+  "callouts": [],
   "read": [
     "../healthy-foods-meta/docs/prd/INIT-HF-001.md",
     "docs/impact/INIT-HF-001.md",
-    "docs/solution/INIT-HF-001/1.md",
-    "../healthy-foods-api/src/app.py",
-    "../healthy-foods/app/api/healthy-foods-api/status/route.ts"
+    "docs/solution/INIT-HF-001.md",
+    "docs/solution/INIT-HF-001-decisions.md"
   ],
   "judge": {"mode": "new-chat"},
   "code_access": ["workspace"],
@@ -95,7 +92,7 @@ Pass. D1 through D8 pass, and there is no out repo to challenge.
   "sensitivity": [
     {"from": "CTR-02", "touches": "REQ-11", "why": "admin order status reads the same booking states"}
   ],
-  "recommend": {"action": "pass", "reasons": [{"id": "1", "text": "D1 through D8 pass", "rows": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8"]}]},
+  "recommend": {"action": "pass", "reasons": [{"id": "1", "text": "D1 through D8 pass on the promoted solution", "rows": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8"]}]},
   "handoff": {"stage": "review-solution", "outcome": "pass"}
 }
 ```
