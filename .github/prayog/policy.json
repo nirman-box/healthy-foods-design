@@ -6,7 +6,6 @@
   "repo": "healthy-foods-design",
   "repo_role": "solution-design",
   "task_gate": "verified",
-  "task_verified_author": true,
   "wave_signoff": "none",
   "required_labels": {},
   "removes_on_push": [
