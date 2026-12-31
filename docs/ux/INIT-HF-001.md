@@ -21,7 +21,7 @@ Current stage: review-ux
 | Artifact | Path | Round | Status |
 |---|---|---|---|
 | ux-brief | docs/ux/INIT-HF-001/ux-brief.md | 1 | confirmed by PM comment |
-| prototype-manifest | docs/ux/INIT-HF-001/prototype-manifest.md | 1 | HTML draft — Figma pending |
+| prototype-manifest | docs/ux/INIT-HF-001/prototype-manifest.md | 1 | Figma lo-fi done |
 | test-plan | docs/ux/INIT-HF-001/test-plan.md | 1 | draft |
 | validation-report | docs/ux/INIT-HF-001/validation-report.md | 1 | proceed |
 | review | docs/ux/INIT-HF-001/review.md | 1 | pass |
