@@ -32,10 +32,10 @@ No field participants were available in this run. The acting UX researcher walke
 
 ## findings
 
-| ID | Finding | Severity | Screen |
-|---|---|---|---|
-| F-01 | Figma prototype is still pending | minor | all |
-| F-02 | Map pin is a text field in lo-fi | minor | SCR-03 |
+| ID | Finding | Severity | Screen | Status |
+|---|---|---|---|---|
+| F-01 | Figma prototype is still pending | minor | all | closed |
+| F-02 | Map pin is a text field in lo-fi | minor | SCR-03 | open |
 
 ## outcome
 

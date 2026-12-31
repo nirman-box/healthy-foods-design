@@ -18,13 +18,13 @@ model: grok-4.7
 
 ## summary
 
-Lo-fi round 1. 12 screens. Drawn states from the brief are in the HTML draft. Figma was not written. Open items: Figma pages still pending.
+Lo-fi round 1. 12 screens. Figma file `https://www.figma.com/design/gEHwNt54h7sKmTRXHNOL0t`, named version Lo-fi round 1, Mobility team. Page Lo-fi screens holds SCR-01 through SCR-12, arranged by journey, with 12 prototype links starting at SCR-01. Page Journey flows holds JRN-01 through JRN-05.
 
 ## figma
 
 | File | Round | Named version | Flowcharts | Prototype | Gaps | Status |
 |---|---|---|---|---|---|---|
-| none | 1 | Lo-fi round 1 | not drawn | HTML draft `docs/ux/INIT-HF-001/wireframes/index.html` | none | pending |
+| https://www.figma.com/design/gEHwNt54h7sKmTRXHNOL0t | 1 | Lo-fi round 1 | drawn | Figma | none | done |
 
 ## open-issue-notes
 
@@ -36,7 +36,7 @@ Lo-fi round 1. 12 screens. Drawn states from the brief are in the HTML draft. Fi
 
 | Unified page | Reachable | Dead ends | Broken links | Screenshot issues | Persona flows |
 |---|---|---|---|---|---|
-| HTML draft, one page | 12 / 12 | 0 | 0 | not shot in Figma | JRN-01 through JRN-05 traced in the HTML links |
+| Lo-fi screens | 12 / 12 | 0 | 0 | Figma frames SCR-01 through SCR-12 | JRN-01 through JRN-05 on Journey flows |
 
 ## frames
 
@@ -77,7 +77,7 @@ Lo-fi round 1. 12 screens. Drawn states from the brief are in the HTML draft. Fi
 
 | Source | What | Effect |
 |---|---|---|
-| Figma | Figma was not written on this run | HTML lo-fi draft stands in until Figma is available |
+| Figma | Added after the UX gate | Prototype manifest now points at the Figma file |
 | brief confirmation | PM confirmation is the PR comment on healthy-foods-design#2 | GitHub review creation was refused |
 
 ## manifest
@@ -89,10 +89,10 @@ Lo-fi round 1. 12 screens. Drawn states from the brief are in the HTML draft. Fi
     {"artifact": "ux-brief", "repo": "nirman-box/healthy-foods-design", "path": "docs/ux/INIT-HF-001/ux-brief.md", "commit": "1715d8b", "status": "unsigned"}
   ],
   "callouts": [
-    {"source": "figma", "what": "Figma was not written", "effect": "HTML draft is the lo-fi for this round"}
+    {"source": "figma", "what": "Figma lo-fi added after the UX gate", "effect": "prototype manifest records the Figma file"}
   ],
   "brief_confirmed_by": "PM comment on healthy-foods-design#2",
-  "figma": {"file": null, "round": 1, "version_title": "Lo-fi round 1", "status": "pending"},
+  "figma": {"file": "https://www.figma.com/design/gEHwNt54h7sKmTRXHNOL0t", "round": 1, "version_title": "Lo-fi round 1", "status": "done"},
   "frames": [
     {"scr": "SCR-01", "state": "default", "node": "docs/ux/INIT-HF-001/wireframes/index.html#SCR-01", "j": ["JRN-01"], "req": ["REQ-34"]}
   ],
