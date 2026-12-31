@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>INIT-HF-001 lo-fi</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; background: #f2f2f2; color: #222; }
+    header, nav, main, section { box-sizing: border-box; }
+    header { background: #ddd; padding: 12px 16px; border-bottom: 1px solid #999; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px; background: #e8e8e8; }
+    nav a, button { color: #222; background: #fff; border: 1px solid #666; padding: 6px 10px; text-decoration: none; }
+    main { padding: 16px; }
+    .screen { display: none; background: #fff; border: 1px solid #888; padding: 16px; max-width: 720px; }
+    .screen.on { display: block; }
+    .state { border: 1px dashed #777; padding: 8px; margin-top: 8px; background: #f7f7f7; }
+    label { display: block; margin-top: 8px; }
+    input { width: 100%; padding: 6px; border: 1px solid #666; }
+  </style>
+</head>
+<body>
+  <header>Healthy Foods lo-fi — INIT-HF-001</header>
+  <nav>
+    <a href="#SCR-01" data-go="SCR-01">SCR-01 Sign in</a>
+    <a href="#SCR-02" data-go="SCR-02">SCR-02 Plan</a>
+    <a href="#SCR-03" data-go="SCR-03">SCR-03 Diet and drop-off</a>
+    <a href="#SCR-04" data-go="SCR-04">SCR-04 Pay</a>
+    <a href="#SCR-05" data-go="SCR-05">SCR-05 Book</a>
+    <a href="#SCR-06" data-go="SCR-06">SCR-06 Meals</a>
+    <a href="#SCR-07" data-go="SCR-07">SCR-07 Kitchen</a>
+    <a href="#SCR-08" data-go="SCR-08">SCR-08 Delivery</a>
+    <a href="#SCR-09" data-go="SCR-09">SCR-09 Admin meals</a>
+    <a href="#SCR-10" data-go="SCR-10">SCR-10 Admin orders</a>
+    <a href="#SCR-11" data-go="SCR-11">SCR-11 Wait</a>
+    <a href="#SCR-12" data-go="SCR-12">SCR-12 Refused</a>
+  </nav>
+  <main>
+    <section class="screen on" id="SCR-01">
+      <h1>Sign in</h1>
+      <label>Email <input value="asha@example.test"></label>
+      <label>Password <input type="password" value="********"></label>
+      <p><button data-go="SCR-02">Sign in as subscriber</button> <button data-go="SCR-07">Kitchen</button> <button data-go="SCR-08">Delivery</button> <button data-go="SCR-09">Admin</button></p>
+      <div class="state">Error: MSG-13 Sign-in did not succeed. You are not signed in.</div>
+      <div class="state">Loading: signing in.</div>
+    </section>
+    <section class="screen" id="SCR-02">
+      <h1>Your plan</h1>
+      <p>Repeating healthy-meal plan. Status: active.</p>
+      <p><button data-go="SCR-03">Set diet and drop-off</button> <button data-go="SCR-06">Meals</button></p>
+      <div class="state">Empty: no plan yet. Start a plan.</div>
+    </section>
+    <section class="screen" id="SCR-03">
+      <h1>Diet and drop-off</h1>
+      <label>Diet profile <input value="Less oil, no peanut"></label>
+      <label>Address <input value="12 Lake Road"></label>
+      <label>Location pin <input value="12.97, 77.59"></label>
+      <p><button data-go="SCR-04">Continue to pay</button></p>
+      <div class="state">Partial: MSG-14 Diet profile saved. Pause was not saved.</div>
+    </section>
+    <section class="screen" id="SCR-04">
+      <h1>Pay</h1>
+      <p>Razorpay takes the payment. Payment details stay in the application.</p>
+      <p><button data-go="SCR-05">Pay</button></p>
+      <div class="state">Error: MSG-06 Payment did not go through. The plan is unpaid.</div>
+      <div class="state">Loading: MSG-11 Still working. A pay can take up to 5 minutes.</div>
+    </section>
+    <section class="screen" id="SCR-05">
+      <h1>Book a meal</h1>
+      <p>Meal: Millet bowl. Slot: Tuesday dinner.</p>
+      <p><button data-go="SCR-06">Book</button></p>
+      <div class="state">Empty: no meals booked yet.</div>
+    </section>
+    <section class="screen" id="SCR-06">
+      <h1>Meals</h1>
+      <p>Millet bowl — booked. Lifecycle: booked, ready, cancelled, delivered.</p>
+      <p><button data-go="SCR-02">Pause plan</button> <button data-go="SCR-06">Skip week</button> <button data-go="SCR-06">Cancel</button></p>
+      <div class="state">MSG-05 This meal can no longer be cancelled. You can pause or skip a later meal on the plan.</div>
+    </section>
+    <section class="screen" id="SCR-07">
+      <h1>Kitchen</h1>
+      <p>Millet bowl — Tuesday dinner.</p>
+      <p><button data-go="SCR-07">Mark ready</button> <button data-go="SCR-07">Mark cancelled</button></p>
+      <div class="state">Empty: MSG-07 There is no booked meal to mark.</div>
+    </section>
+    <section class="screen" id="SCR-08">
+      <h1>Delivery</h1>
+      <p>Ready meal: Millet bowl. Drop-off: 12 Lake Road, pin 12.97, 77.59.</p>
+      <p><button data-go="SCR-08">Mark delivered</button></p>
+      <div class="state">Empty: MSG-08 There is no ready meal to deliver.</div>
+    </section>
+    <section class="screen" id="SCR-09">
+      <h1>Admin meals</h1>
+      <p>Millet bowl</p>
+      <p><button data-go="SCR-09">Create meal</button> <button data-go="SCR-09">Remove meal</button></p>
+      <div class="state">MSG-15 This meal is removed. Confirm transfer of the meal plan to a new meal plan.</div>
+      <div class="state">Empty: MSG-16 There are no meals yet.</div>
+      <p><button data-go="SCR-10">Orders</button></p>
+    </section>
+    <section class="screen" id="SCR-10">
+      <h1>Admin orders</h1>
+      <p>Order 1042 — booked. Payments tagged to users. Cancel timeline: 24 hours.</p>
+      <div class="state">Empty: MSG-09 There are no orders yet.</div>
+      <div class="state">Partial: some counts are missing.</div>
+    </section>
+    <section class="screen" id="SCR-11">
+      <h1>Still working</h1>
+      <p>MSG-11 Still working. Stay on this step. A save, mark, or read can take up to 60 seconds.</p>
+      <div class="state">MSG-12 That did not finish. Try again.</div>
+    </section>
+    <section class="screen" id="SCR-12">
+      <h1>Refused</h1>
+      <p>MSG-10 You cannot do that on this order. Use the action for your role.</p>
+      <p><button data-go="SCR-01">Back to sign in</button></p>
+    </section>
+  </main>
+  <script>
+    function show(id) {
+      document.querySelectorAll('.screen').forEach(s => s.classList.toggle('on', s.id === id));
+    }
+    document.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', e => {
+      e.preventDefault();
+      show(el.getAttribute('data-go'));
+    }));
+    if (location.hash) show(location.hash.slice(1));
+  </script>
+</body>
+</html>
