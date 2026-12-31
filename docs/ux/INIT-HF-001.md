@@ -16,8 +16,9 @@ model: grok-4.7
 
 # UX — INIT-HF-001
 
-Current stage: write-ux-brief
+Current stage: build-lofi-wireframe
 
 | Artifact | Path | Round | Status |
 |---|---|---|---|
-| ux-brief | docs/ux/INIT-HF-001/ux-brief.md | 1 | draft — awaiting PM confirmation |
+| ux-brief | docs/ux/INIT-HF-001/ux-brief.md | 1 | confirmed by PM comment |
+| prototype-manifest | docs/ux/INIT-HF-001/prototype-manifest.md | 1 | HTML draft — Figma pending |
