@@ -44,6 +44,20 @@ The same five roles scored the finished screens. Every score is at least 8/10.
 
 Round 3 keeps the round 2 colours and adds the brand mark, the split sign-in panel, photos, and the mobile tab bar. Kitchen, delivery, checkout, and the admin refusal screen use the same shell.
 
+## Round 4
+
+The same five roles scored the screens after the checkout, booking, delivery, menu, and plan fixes, and after the 1280px layout pass.
+
+| Expert | Score | What the screens show |
+|---|---|---|
+| Food-delivery consumer UX | 9/10 | Booking confirmation, the booked meal in the list, checkout order summary, and one card per meal |
+| Visual and brand | 9/10 | Split sign-in, order summary, admin count cards with icons, and the shared green shell |
+| Mobile-first interaction | 8/10 | Bottom tabs and full-width actions. The plan actions stay visible, and unavailable actions are faded |
+| Accessibility | 8/10 | Loading uses a spinner and a sentence. Pause and Skip are disabled until a plan exists |
+| Ops-tool UX | 9/10 | Admin counts, kitchen order ids, and delivery address with pin after the skeleton |
+
+Every score is at least 8/10.
+
 ## Converged brief location
 
 This file, and the hi-fi direction section added to `docs/ux/INIT-HF-001/ux-brief.md`.
